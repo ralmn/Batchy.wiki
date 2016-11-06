@@ -15,4 +15,4 @@ Les batchs sont fait pour faire du traitement de données de masse de façon aut
 
 ##[[BatchSession|BatchSession]]
 
-##[[Enchaînement de Batch||Enchaînement de Batch]]
+##[[Enchaînement de Batch|Enchaînement de Batch]]
