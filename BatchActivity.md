@@ -7,7 +7,7 @@ Ce type de batch activity classique sélectionne toutes les données d'un coup p
 export default class BA_XXX extends BatchActivity<T, BS_XXX>
 ```
 
-##Méthodes
+##Méthodes obligatoire a définir
 
 ###selectData
 ```TypeScript
