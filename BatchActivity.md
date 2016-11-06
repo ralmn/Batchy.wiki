@@ -4,14 +4,14 @@ Ce type de batch activity classique sélectionne toutes les données d'un coup p
 
 ##Définition de la classe
 ```TypeScript
-export default class BA_XXX extends BatchActivity<number, BS_XXX>
+export default class BA_XXX extends BatchActivity<T, BS_XXX>
 ```
 
 ##Méthodes
 
 ###selectData
 ```TypeScript
-public selectData(callback : {([]): void}, params?: any) : voi
+public selectData(callback : {([]): void}, params?: any) : void
 ```
 
 `callback`: Fonction de callback avec la liste des éléments.
