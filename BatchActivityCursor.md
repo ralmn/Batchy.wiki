@@ -5,7 +5,7 @@ Ce type de Batch Activity permet de faire la sélection des données progressive
 ##Définition
 
 ```Typescript
-export default class BA_XXX extends BatchActivityCursorCluster<T, BS_XXXr> 
+export default class BA_XXX extends BatchActivityCursor<T, BS_XXXr> 
 ```
 
 ##Méthode
