@@ -28,6 +28,7 @@ public splitData(datas: Array<T>) : Array<Array<T>
 
 **Retourne** : Liste de packet (donc liste de liste d'éléments).
 
+###createBatchSession
 
 ```TypeScript
 public createBatchSession(): U;
