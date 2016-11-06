@@ -1,5 +1,7 @@
 #BatchActivity
 
+Ce type de batch activity classique sélectionne toutes les données d'un coup puis les reparties en différents paquet pour chaque BS. 
+
 ##Définition de la classe
 ```TypeScript
 export default class BA_XXX extends BatchActivity<number, BS_XXX>
