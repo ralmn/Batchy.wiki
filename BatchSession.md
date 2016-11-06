@@ -29,5 +29,5 @@ protected finishOneData(returningCode: number)
 **Doit obligatoirement être appelé a la fin du traitement d'un élément
 `returningCode` : Code de retour 
 * -1 : Tout c'est bien passée
-* de 1 à 9 : Erreur non bloquante, le traitement peut continuer
-* de 10 à +infini : Erreur bloquante la traitement se stop
+* de 1 à 9 : Erreur non bloquante, le traitement des autres éléments peut continuer
+* de 10 à +infini : Erreur bloquante la traitement des autres éléments se stop
