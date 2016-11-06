@@ -8,7 +8,7 @@ Ce type de Batch Activity permet de faire la sélection des données progressive
 export default class BA_XXX extends BatchActivityCursor<T, BS_XXXr> 
 ```
 
-##Méthode obligatoire a définir
+##Méthodes obligatoire a définir
 
 ###getCountData
 ```Typescript
