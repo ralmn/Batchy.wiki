@@ -2,23 +2,23 @@
 
 #BatchActivity
 
-Ce type de batch activity classique sélectionne toutes les données d'un coup puis les reparties en différents paquet pour chaque BS. 
+This typical type of Batch Activity select all the data at once, and divide them in differents packets for each BS.
 
-##Définition de la classe
+##Definition of the class
 ```TypeScript
 export default class BA_XXX extends BatchActivity<T, BS_XXX>
 ```
 
-##Méthodes obligatoire a définir
+##Methods required to define
 
 ###selectData
 ```TypeScript
 public selectData(callback : {([]): void}, params?: any) : void
 ```
 
-`callback`: Fonction de callback avec la liste des éléments.
+`callback`: Return a callback with one paramater, the list of elements.
 
-`params` paramètre données au lancement du batch (dans json du [[chainBatch|chainBatch]])
+`params` Parameter set at the launch of the batch (json of the Chain Batch)
 
 ###splitData
 
@@ -26,9 +26,9 @@ public selectData(callback : {([]): void}, params?: any) : void
 public splitData(datas: Array<T>) : Array<Array<T>
 ````
 
-`data` Données récupéré par la méthode `selectData`
+`data` Data recovered by `selectData`
 
-**Retourne** : Liste de packet (donc liste de liste d'éléments).
+**Return** : List of packet (a.k.a the list of elements).
 
 ###createBatchSession
 
@@ -36,5 +36,5 @@ public splitData(datas: Array<T>) : Array<Array<T>
 public createBatchSession(): U;
 ```
 
-**Retourne** : La classe de la Batch Session U (`BS_XXX`).
+**Return** : The class of the Batch Session U (`BS_XXX`).
 
