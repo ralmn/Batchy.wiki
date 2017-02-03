@@ -1,6 +1,6 @@
 #Comment ça marche
 
-Chaque batch est découpé en deux partie :100: 
+Chaque batch est découpé en deux partie :
  
 1. La "Batch Activty" qui s'occupe de sélectionner les données à traiter.
 2. La "Batch Session" qui fait le traitement des données 1 à 1
